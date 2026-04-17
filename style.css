@@ -1,0 +1,4 @@
+.container {
+    background: linear-gradient(to right, green, purple, red);
+    opacity: 0.8;
+}
