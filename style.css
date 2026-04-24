@@ -1,19 +1,155 @@
+
 .container-fluid {
     height: 80px;
     background: linear-gradient(90deg, rgba(95,138,78,1) 0%, rgba(67,31,130,1) 50%, rgba(140,35,46,1) 100%);
 }
-.label-covid { color: #4caf50; }
-.label-mpox  { color: #e53935; }
-.label-ebola { color: #9c27b0; }
 
 .area-grafico {
-    flex: 1;
     display: flex;
+    flex: 1;
     align-items: center;
     justify-content: center;
     padding: 20px;
 }
+
+#btnCovid {
+    position: fixed;
+    left: 10px;
+    top: 50%;
+    z-index: 1001;
+    width: 80px;
+    height: 80px;
+    border: none;
+    background: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+#menuCovid {
+    position: fixed;
+    top: 0;
+    left: -420px;
+    width: 400px;
+    height: 100%;
+    background: grey;
+    padding: 20px;
+    transition: 0.4s;
+    z-index: 10000;
+    overflow-y: auto;
+}
+
+#menuCovid.abrirD {
+    left: 0;
+}
+
+#fecharCovid {
+    float: right;
+}
+
+#btnRegistrarCovid {
+    margin-top: 8px;
+}
+
+#btnMpox {
+    position: fixed;
+    right: 10px;
+    top: 50%;
+    z-index: 1001;
+    width: 80px;
+    height: 80px;
+    border: none;
+    background: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+#menuMpox {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 400px;
+    height: 100%;
+    background: grey;
+    padding: 20px;
+    transition: 0.4s;
+    z-index: 10000;
+    overflow-y: auto;
+}
+
+#menuMpox.abrirE {
+    right: 0;
+}
+
+#fecharMpox {
+    float: right;
+}
+
+#btnRegistrarMpox {
+    margin-top: 8px;
+}
+
+.menu-baixo {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+#menuEbola {
+    position: fixed;
+    bottom: -400px;
+    left: 0;
+    width: 100%;
+    height: 320px;
+    background: #2d003e;
+    padding: 20px;
+    transition: 0.4s;
+    z-index: 10000;
+    color: white;
+    overflow-x: auto;
+}
+
+#menuEbola.abrirCima {
+    bottom: 0;
+}
+
+#fecharEbola {
+    float: right;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.ebola-conteudo {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 10px;
+}
+
+.ebola-col {
+    min-width: 200px;
+}
+
+#btnRegistrarEbola {
+    margin-top: 8px;
+}
+
 .label-covid { color: #4caf50; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
 .label-mpox  { color: #9c27b0; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
 .label-ebola { color: #9c27b0; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
 
+.covid { color: #4caf50; }
+.mpox  { color: #9c27b0; }
+.ebola { color: #e53935; }

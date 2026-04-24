@@ -4,49 +4,121 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link   href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
     <title>Sistema de Epidemias</title>
 </head>
 <body>
-    <div class = "container-fluid">
-            <div class = "row d-flex justify-content-center align-items-center text-white">
-                <div class="col-3">
-                    <p id="date" class = "text-center"></p>
-                </div>
-                <div class="col-6">
-                    <h2 class = "text-center">SISTEMA DE MONITORAMENTO DE EPIDEMIAS HEMERGENTES</h2>
-                </div>
-                <div class="col-3">
-                    <p id="hour" class = "text-center"></p>
-                </div>
+ 
+    <!-- BARRA SUPERIOR -->
+    <div class="container-fluid">
+        <div class="row d-flex justify-content-center align-items-center text-white">
+            <div class="col-3">
+                <p id="date" class="text-center"></p>
             </div>
+            <div class="col-6">
+                <h2 class="text-center">SISTEMA DE MONITORAMENTO DE EPIDEMIAS HEMERGENTES</h2>
+            </div>
+            <div class="col-3">
+                <p id="hour" class="text-center"></p>
+            </div>
+        </div>
     </div>
+ 
+    <!-- GRÁFICO PRINCIPAL DE BARRAS -->
     <div class="container-paises d-flex justify-content-center align-items-center">
         <div class="area-grafico">
             <canvas id="grafico"></canvas>
         </div>
     </div>
-
-        <div id="Covid" class="menu-lateral">
-            <img src="covid.png" width="80" alt="covid">
-            <span class="label-covid">COVID</span>
+ 
+    <!-- BOTÃO COVID (esquerdo) -->
+    <button id="btnCovid">
+        <img src="covid.png" width="80" alt="covid" id="imgCovid">
+        <span class="label-covid">COVID</span>
+    </button>
+ 
+    <!-- MENU COVID (desliza da esquerda) -->
+    <div id="menuCovid">
+        <button id="fecharCovid">X</button>
+        <h3>Casos de COVID</h3>
+        <p>Casos Registrados: <strong id="totalCovid">0</strong></p>
+        <div id="graficoCovid" style="width: 360px; height: 250px;"></div>
+        <div>
+            <p class="covid">registrar novo caso</p>
+            <select id="selectCovid" class="form-select" aria-label="Default select example">
+                <option value="Australia">Australia</option>
+                <option value="Brasil">Brasil</option>
+                <option value="China">China</option>
+                <option value="EUA">EUA</option>
+                <option value="Russia">Russia</option>
+            </select>
+            <button id="btnRegistrarCovid">registrar</button>
         </div>
-
-
-        <div id="Mpox" class="menu-lateral">
-            <img src="mpox.png" width="80" alt="mpox">
-            <span class="label-mpox">MPOX</span>
+    </div>
+ 
+    <button id="btnMpox">
+        <img src="mpox.png" width="80" alt="mpox">
+        <span class="label-mpox">MPOX</span>
+    </button>
+ 
+    <div id="menuMpox">
+        <button id="fecharMpox">X</button>
+        <h3>Casos de MPOX</h3>
+        <p>Casos Registrados: <strong id="totalMpox">0</strong></p>
+        <div id="graficoMpox" style="width: 360px; height: 250px;"></div>
+        <div>
+            <p class="mpox">registrar novo caso</p>
+            <select id="selectMpox" class="form-select" aria-label="Default select example">
+                <option value="Australia">Australia</option>
+                <option value="Brasil">Brasil</option>
+                <option value="China">China</option>
+                <option value="EUA">EUA</option>
+                <option value="Russia">Russia</option>
+            </select>
+            <button id="btnRegistrarMpox">registrar</button>
         </div>
-
     </div>
 
-    <div id="Ebola" class="menu-baixo">
+<div id="Ebola" class="menu-baixo" style="cursor:pointer">
         <img src="ebola.png" width="80" alt="ebola">
         <span class="label-ebola">EBOLA</span>
     </div>
 
-     <script src="javascript.js"></script>
+    <div id="menuEbola">
+        <button id="fecharEbola">X</button>
+        <div class="ebola-grid">
+
+            <div>
+                <h3>Informações: EBOLA</h3>
+                <p>Casos Registrados: <strong id="totalEbola">0</strong></p>
+                <hr>
+                <p><strong>Registrar Novo Caso</strong></p>
+                <select id="selectEbola" class="form-select">
+                    <option value="Australia">Australia</option>
+                    <option value="Brasil">Brasil</option>
+                    <option value="China">China</option>
+                    <option value="EUA">EUA</option>
+                    <option value="Russia">Russia</option>
+                </select>
+                <button id="btnRegistrarEbola" class="btn-registrar-ebola">Registrar</button>
+            </div>
+
+            <div>
+                <table class="tabela-ebola">
+                    <thead>
+                        <tr><th>País</th><th>Casos Registrados</th></tr>
+                    </thead>
+                    <tbody id="tabelaEbola"></tbody>
+                </table>
+            </div>
+
+            <div id="graficoPizzaEbola" style="width: 250px; height: 200px;"></div>
+        </div>
+    </div>
+ 
+    <script src="javascript.js"></script>
 </body>
 </html>
