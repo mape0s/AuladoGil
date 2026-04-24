@@ -136,9 +136,9 @@ document.getElementById("btnRegistrarMpox").onclick = () => {
 };
 
 google.charts.load('current', { 'packages': ['geochart'] });
-google.charts.setOnLoadCallback(drawRegionsMap);
+google.charts.setOnLoadCallback(drawRegionsMapMpox);
 
-function drawRegionsMap() {
+function drawRegionsMapMpox() {
     var data = google.visualization.arrayToDataTable([
         ['Country',       'Casos MPOX'],
         ['Brazil',        contarCasos('MPOX', 'Brasil')],
