@@ -147,9 +147,9 @@
 }
 
 .label-covid { color: #4caf50; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
-.label-mpox  { color: #9c27b0; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
+.label-mpox  { color: #fd0606; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
 .label-ebola { color: #9c27b0; font-weight: bold; font-size: 15px; letter-spacing: 1px; }
 
 .covid { color: #4caf50; }
-.mpox  { color: #9c27b0; }
-.ebola { color: #e53935; }
+.mpox  { color: #ff0000; }
+.ebola { color: #f700ea; }

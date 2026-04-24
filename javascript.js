@@ -60,8 +60,8 @@ const chartInstance = new Chart(ctx, {
         labels: paises,
         datasets: [
             { label: 'COVID', data: paises.map(p => contarCasos('COVID', p)), backgroundColor: '#4caf50', borderColor: '#2e7d32', borderWidth: 1 },
-            { label: 'MPOX',  data: paises.map(p => contarCasos('MPOX',  p)), backgroundColor: '#9c27b0', borderColor: '#6a0080', borderWidth: 1 },
-            { label: 'EBOLA', data: paises.map(p => contarCasos('EBOLA', p)), backgroundColor: '#e53935', borderColor: '#b71c1c', borderWidth: 1 },
+            { label: 'MPOX',  data: paises.map(p => contarCasos('MPOX',  p)), backgroundColor: '#fa0808', borderColor: '#f70c0c', borderWidth: 1 },
+            { label: 'EBOLA', data: paises.map(p => contarCasos('EBOLA', p)), backgroundColor: '#a000eb', borderColor: '#eb1498', borderWidth: 1 },
         ]
     },
     options: {
